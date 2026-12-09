@@ -5,18 +5,23 @@ business logic processor fed by an event journal, matching back and lay bets ent
 
 ## Stack
 
-- Java 25
-- Gradle (Groovy DSL, wrapper included)
+- Java 25 (Gradle toolchain)
+- Spring Boot 4.2.0 (Gradle plugin and BOM)
+- Gradle 9.9.3 (Groovy DSL, wrapper included)
 - Lombok, Caffeine
+- JUnit (Jupiter 6.x, as managed by the Spring Boot BOM)
+
+Library versions are not pinned by hand: they follow the latest releases compatible with
+Java 25 and are managed by the Spring Boot BOM.
 
 ## Layout
 
 | Package | Purpose |
 |---|---|
-| `com.memdex.engine` | Single-threaded business logic processor |
-| `com.memdex.matching` | Order books and matching |
-| `com.memdex.model` | Domain model |
-| `com.memdex.journal` | Event journal and replay |
+| `com.carlos.memdex.engine` | Single-threaded business logic processor |
+| `com.carlos.memdex.matching` | Order books and matching |
+| `com.carlos.memdex.model` | Domain model |
+| `com.carlos.memdex.journal` | Event journal and replay |
 
 ## Build
 

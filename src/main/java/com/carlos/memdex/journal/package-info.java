@@ -1,2 +1,2 @@
 /** Event journal and replay for recovery. */
-package com.memdex.journal;
+package com.carlos.memdex.journal;

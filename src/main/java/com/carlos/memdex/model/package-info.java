@@ -1,2 +1,2 @@
 /** Domain model: markets, selections, orders, bets. */
-package com.memdex.model;
+package com.carlos.memdex.model;
