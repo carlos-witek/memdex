@@ -28,3 +28,13 @@ Java 25 and are managed by the Spring Boot BOM.
 ```bash
 ./gradlew build
 ```
+
+## Postgres
+
+`compose.yaml` runs the official `postgres` image (dev-only credentials `memdex`/`memdex`/`memdex`)
+with a named volume and a `pg_isready` healthcheck.
+
+- `./gradlew bootRun` starts it automatically through Spring Boot's Docker Compose support.
+- Manually: `docker compose up -d` / `docker compose down`.
+- **Docker must be running for `./gradlew build`**: the integration test starts its own
+  Postgres with Testcontainers (`@ServiceConnection`); Docker Compose support is disabled in tests.

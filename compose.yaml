@@ -1,0 +1,22 @@
+# Local development database. Started automatically by Spring Boot's Docker Compose
+# support on bootRun, or manually with `docker compose up -d`.
+# Credentials are dev-only.
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: memdex
+      POSTGRES_USER: memdex
+      POSTGRES_PASSWORD: memdex
+    ports:
+      - "5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U memdex -d memdex"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  postgres-data:
