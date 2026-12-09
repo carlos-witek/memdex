@@ -5,7 +5,7 @@ business logic processor fed by an event journal, matching back and lay bets ent
 
 ## Stack
 
-- Java 21
+- Java 25
 - Gradle (Groovy DSL, wrapper included)
 - Lombok, Caffeine
 
