@@ -18,10 +18,9 @@ Java 25 and are managed by the Spring Boot BOM.
 
 | Package | Purpose |
 |---|---|
-| `com.carlos.memdex.engine` | Single-threaded business logic processor |
-| `com.carlos.memdex.matching` | Order books and matching |
-| `com.carlos.memdex.model` | Domain model |
-| `com.carlos.memdex.journal` | Event journal and replay |
+| `com.carlos.memdex.controllers` | Inbound entry points (HTTP / API layer) |
+| `com.carlos.memdex.services` | Business logic and orchestration |
+| `com.carlos.memdex.repositories` | Persistence access |
 
 ## Build
 
