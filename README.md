@@ -19,6 +19,8 @@ Java 25 and are managed by the Spring Boot BOM.
 | Package | Purpose |
 |---|---|
 | `com.carlos.memdex.controllers` | Inbound entry points (HTTP / API layer) |
+| `com.carlos.memdex.controllers.requests` | Inbound request payloads (DTOs) |
+| `com.carlos.memdex.controllers.responses` | Outbound response payloads (DTOs) |
 | `com.carlos.memdex.services` | Business logic and orchestration |
 | `com.carlos.memdex.repositories` | Persistence access |
 
