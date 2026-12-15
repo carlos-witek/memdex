@@ -28,7 +28,7 @@ Java 25 and are managed by the Spring Boot BOM.
 
 Controller classes carry the Spring controller annotations (`@RestController`, `@RequestMapping`, ...); validation annotations (`@Valid`, `@NotNull`, ...) go on the interfaces in `controllers.apis`.
 
-Services are broken down by domain: small, single-class services live directly in `services`; larger domains get their own sub-package (`services.<domain>`).
+Services are broken down by domain: small, single-class services live directly in `services`; larger domains get their own sub-package (`services.<domain>`). Services are concrete classes; no interface is created by default (add one only when there is a real need).
 
 ## Build
 
