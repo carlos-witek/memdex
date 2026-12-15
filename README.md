@@ -19,11 +19,14 @@ Java 25 and are managed by the Spring Boot BOM.
 | Package | Purpose |
 |---|---|
 | `com.carlos.memdex.controllers` | Inbound entry points (HTTP / API layer) |
+| `com.carlos.memdex.controllers.apis` | Controller interfaces (validation annotations) |
 | `com.carlos.memdex.controllers.requests` | Inbound request payloads (DTOs) |
 | `com.carlos.memdex.controllers.responses` | Outbound response payloads (DTOs) |
 | `com.carlos.memdex.services` | Business logic and orchestration |
 | `com.carlos.memdex.repositories` | Persistence access |
 | `com.carlos.memdex.repositories.entities` | Persistent entities mapped by the repositories |
+
+Controller classes carry the Spring controller annotations (`@RestController`, `@RequestMapping`, ...); validation annotations (`@Valid`, `@NotNull`, ...) go on the interfaces in `controllers.apis`.
 
 Services are broken down by domain: small, single-class services live directly in `services`; larger domains get their own sub-package (`services.<domain>`).
 
