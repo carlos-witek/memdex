@@ -25,6 +25,8 @@ Java 25 and are managed by the Spring Boot BOM.
 | `com.carlos.memdex.repositories` | Persistence access |
 | `com.carlos.memdex.repositories.entities` | Persistent entities mapped by the repositories |
 
+Services are broken down by domain: small, single-class services live directly in `services`; larger domains get their own sub-package (`services.<domain>`).
+
 ## Build
 
 ```bash
