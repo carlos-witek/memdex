@@ -23,6 +23,7 @@ Java 25 and are managed by the Spring Boot BOM.
 | `com.carlos.memdex.controllers.responses` | Outbound response payloads (DTOs) |
 | `com.carlos.memdex.services` | Business logic and orchestration |
 | `com.carlos.memdex.repositories` | Persistence access |
+| `com.carlos.memdex.repositories.entities` | Persistent entities mapped by the repositories |
 
 ## Build
 
